@@ -1,4 +1,4 @@
-## ArduinoRadar-Display
+# ArduinoRadar-Display
 Radar ultrasonico con Arduino con display grafico in python.
 
 Circuito:
